@@ -1,0 +1,341 @@
+{
+  "pdf_info": {
+    "file_path": "/var/folders/km/68cwyx4x3rg8c318442b3lkw0000gn/T/tmp7lwwws8u.pdf",
+    "file_name": "tmp7lwwws8u.pdf",
+    "analysis_date": "2025-09-15T20:46:29.046235",
+    "extraction_method": "pdfplumber"
+  },
+  "document_metadata": {
+    "title": "(anonymous)",
+    "author": "(anonymous)",
+    "subject": "(unspecified)",
+    "creator": "(unspecified)",
+    "pages": 2
+  },
+  "document_type": "financial (confidence: 0.57)",
+  "text_analysis": {
+    "basic_stats": {
+      "character_count": 2283,
+      "word_count": 317,
+      "sentence_count": 7,
+      "avg_words_per_sentence": 45.29,
+      "avg_chars_per_word": 7.2
+    },
+    "keywords": [
+      [
+        "cid:127",
+        14
+      ],
+      [
+        "market",
+        9
+      ],
+      [
+        "energy",
+        8
+      ],
+      [
+        "solutions",
+        6
+      ],
+      [
+        "technology",
+        4
+      ],
+      [
+        "management",
+        4
+      ],
+      [
+        "funding",
+        4
+      ],
+      [
+        "ecotech",
+        3
+      ],
+      [
+        "sustainable",
+        3
+      ],
+      [
+        "expansion",
+        3
+      ],
+      [
+        "billion",
+        3
+      ],
+      [
+        "2027",
+        3
+      ],
+      [
+        "building",
+        3
+      ],
+      [
+        "page",
+        2
+      ],
+      [
+        "startup",
+        2
+      ]
+    ],
+    "key_phrases": [
+      [
+        "127",
+        0.10409786326598462
+      ],
+      [
+        "cid",
+        0.10409786326598462
+      ],
+      [
+        "cid 127",
+        0.10409786326598462
+      ],
+      [
+        "market",
+        0.0639879209465048
+      ],
+      [
+        "energy",
+        0.060985435694774895
+      ],
+      [
+        "solutions",
+        0.06054727608391033
+      ],
+      [
+        "funding",
+        0.04818271482403412
+      ],
+      [
+        "expansion",
+        0.04643469324236308
+      ],
+      [
+        "technology",
+        0.040343066896244305
+      ],
+      [
+        "ecotech",
+        0.03879323518555812
+      ]
+    ],
+    "numerical_data": {
+      "percentages": [
+        "30%",
+        "30%",
+        "350%",
+        "25.1%",
+        "40%",
+        "30%",
+        "20%",
+        "10%"
+      ],
+      "currencies": [
+        "$2",
+        "$47",
+        "$47",
+        "$8",
+        "$500",
+        "$1",
+        "$700",
+        "$2",
+        "$2",
+        "$700",
+        "$5",
+        "$4",
+        "$1",
+        "$12",
+        "$7",
+        "$5",
+        "$24",
+        "$12",
+        "$11",
+        "$2",
+        "$1",
+        "$750",
+        "$500",
+        "$250"
+      ],
+      "years": [
+        "20",
+        "20",
+        "20",
+        "20",
+        "20",
+        "20",
+        "20"
+      ],
+      "all_numbers": [
+        1.0,
+        30.0,
+        2.5,
+        127.0,
+        30.0,
+        127.0,
+        47.0,
+        2027.0,
+        127.0,
+        40.0,
+        127.0,
+        15.0,
+        127.0,
+        350.0,
+        5.0,
+        47.0,
+        2027.0,
+        25.1,
+        127.0,
+        127.0,
+        127.0,
+        127.0,
+        127.0,
+        8.5,
+        5.0,
+        2024.0,
+        1.0,
+        25.0,
+        2025.0,
+        2.0,
+        2.0,
+        85.0,
+        2026.0,
+        5.0,
+        4.0,
+        1.0,
+        180.0,
+        2027.0,
+        12.0,
+        7.0,
+        5.0,
+        350.0,
+        2028.0,
+        24.0,
+        12.0,
+        11.0,
+        600.0,
+        2.0,
+        2.5,
+        127.0,
+        40.0,
+        1.0,
+        127.0,
+        30.0,
+        127.0,
+        20.0,
+        127.0,
+        10.0,
+        3.0
+      ],
+      "statistics": {
+        "count": 59,
+        "mean": 305.128813559322,
+        "median": 40.0,
+        "std": 639.5406823838622,
+        "min": 1.0,
+        "max": 2028.0
+      }
+    },
+    "sentences": [
+      "EcoTech Solutions: Sustainable Technology Startup Proposal Executive Summary EcoTech Solutions is a pioneering startup focused on developing sustainable technology solutions for the renewable energy sector.",
+      "Our innovative IoT-based energy management platform optimizes energy consumption in commercial buildings, reducing costs by up to 30 while minimizing environmental impact.",
+      "We are seeking 2.5 million in Series A funding to accelerate product development and market expansion.",
+      "Key Highlights: (cid:127) Proven technology with 30 energy savings (cid:127) Target market size of 47 billion by 2027 (cid:127) Strong founding team with 40 years combined experience (cid:127) Pilot program success with 15 commercial partners (cid:127) Projected ROI of 350 for investors over 5 years Market Analysis The global smart building market is experiencing unprecedented growth, projected to reach 47 billion by 2027 with a CAGR of 25.1.",
+      "Key market drivers include: (cid:127) Increasing focus on energy efficiency and sustainability (cid:127) Government regulations promoting green building standards (cid:127) Rising energy costs driving demand for optimization solutions (cid:127) Growing adoption of IoT and smart building technologies (cid:127) Corporate sustainability initiatives and ESG requirements Our addressable market represents approximately 8.5 billion, with competitors primarily offering partial solutions rather than comprehensive energy management platforms.",
+      "Financial Projections (5-Year) Year Revenue Expenses Net Income Customers 2024 500K 1.2M -700K 25 2025 2.1M 2.8M -700K 85 2026 5.8M 4.2M 1.6M 180 2027 12.3M 7.1M 5.2M 350 2028 24.7M 12.8M 11.9M 600 Funding Request We are seeking 2.5 million in Series A funding to accelerate growth and market penetration.",
+      "The funding will be allocated as follows: (cid:127) Product Development (40  1.0M for platform enhancement and new features (cid:127) Sales  Marketing (30  750K for customer acquisition and market expansion (cid:127) Operations (20  500K for team expansion and infrastructure (cid:127) Working Capital (10  250K for operational cash flow management This investment will enable us to achieve profitability by Year 3 and position EcoTech Solutions as a market leader in sustainable energy management technology."
+    ]
+  },
+  "executive_summary": {
+    "document_info": {
+      "word_count": 420,
+      "sentence_count": 7,
+      "estimated_reading_time_minutes": 2.1,
+      "metadata": {
+        "title": "(anonymous)",
+        "author": "(anonymous)",
+        "subject": "(unspecified)",
+        "creator": "(unspecified)",
+        "pages": 2
+      }
+    },
+    "summaries": {
+      "short": "Our innovative IoT-based energy management platform optimizes energy\nconsumption in commercial buildings, reducing costs by up to 30% while minimizing environmental\nimpact. Key Highlights:\n(cid:127) Proven technology with 30% energy savings\n(cid:127) Target market size of $47 billion by 2027\n(cid:127) Strong founding team with 40+ years combined experience\n(cid:127) Pilot program success with 15 commercial partners\n(cid:127) Projected ROI of 350% for investors over 5 years\nMarket Analysis\nThe global smart building market is experiencing unprecedented growth, projected to reach $47 billion\nby 2027 with a CAGR of 25.1%. Key market drivers include:\n(cid:127) Increasing focus on energy efficiency and sustainability\n(cid:127) Government regulations promoting green building standards\n(cid:127) Rising energy costs driving demand for optimization solutions\n(cid:127) Growing adoption of IoT and smart building technologies\n(cid:127) Corporate sustainability initiatives and ESG requirements\nOur addressable market represents approximately $8.5 billion, with competitors primarily offering partial\nsolutions rather than comprehensive energy management platforms.",
+      "medium": "Our innovative IoT-based energy management platform optimizes energy\nconsumption in commercial buildings, reducing costs by up to 30% while minimizing environmental\nimpact. We are seeking $2.5 million in Series A funding to accelerate product development and market\nexpansion. Key Highlights:\n(cid:127) Proven technology with 30% energy savings\n(cid:127) Target market size of $47 billion by 2027\n(cid:127) Strong founding team with 40+ years combined experience\n(cid:127) Pilot program success with 15 commercial partners\n(cid:127) Projected ROI of 350% for investors over 5 years\nMarket Analysis\nThe global smart building market is experiencing unprecedented growth, projected to reach $47 billion\nby 2027 with a CAGR of 25.1%. Key market drivers include:\n(cid:127) Increasing focus on energy efficiency and sustainability\n(cid:127) Government regulations promoting green building standards\n(cid:127) Rising energy costs driving demand for optimization solutions\n(cid:127) Growing adoption of IoT and smart building technologies\n(cid:127) Corporate sustainability initiatives and ESG requirements\nOur addressable market represents approximately $8.5 billion, with competitors primarily offering partial\nsolutions rather than comprehensive energy management platforms. The\nfunding will be allocated as follows:\n(cid:127) Product Development (40%): $1.0M for platform enhancement and new features\n(cid:127) Sales & Marketing (30%): $750K for customer acquisition and market expansion\n(cid:127) Operations (20%): $500K for team expansion and infrastructure\n(cid:127) Working Capital (10%): $250K for operational cash flow management\nThis investment will enable us to achieve profitability by Year 3 and position EcoTech Solutions as a\nmarket leader in sustainable energy management technology.",
+      "long": "\n--- Page 1 ---\nEcoTech Solutions: Sustainable Technology Startup\nProposal\nExecutive Summary\nEcoTech Solutions is a pioneering startup focused on developing sustainable technology solutions for\nthe renewable energy sector. Our innovative IoT-based energy management platform optimizes energy\nconsumption in commercial buildings, reducing costs by up to 30% while minimizing environmental\nimpact. We are seeking $2.5 million in Series A funding to accelerate product development and market\nexpansion.\nKey Highlights:\n(cid:127) Proven technology with 30% energy savings\n(cid:127) Target market size of $47 billion by 2027\n(cid:127) Strong founding team with 40+ years combined experience\n(cid:127) Pilot program success with 15 commercial partners\n(cid:127) Projected ROI of 350% for investors over 5 years\nMarket Analysis\nThe global smart building market is experiencing unprecedented growth, projected to reach $47 billion\nby 2027 with a CAGR of 25.1%. Key market drivers include:\n(cid:127) Increasing focus on energy efficiency and sustainability\n(cid:127) Government regulations promoting green building standards\n(cid:127) Rising energy costs driving demand for optimization solutions\n(cid:127) Growing adoption of IoT and smart building technologies\n(cid:127) Corporate sustainability initiatives and ESG requirements\nOur addressable market represents approximately $8.5 billion, with competitors primarily offering partial\nsolutions rather than comprehensive energy management platforms.\nFinancial Projections (5-Year)\nYear Revenue Expenses Net Income Customers\n2024 $500K $1.2M -$700K 25\n2025 $2.1M $2.8M -$700K 85\n2026 $5.8M $4.2M $1.6M 180\n2027 $12.3M $7.1M $5.2M 350\n2028 $24.7M $12.8M $11.9M 600\nFunding Request\n\n--- Page 2 ---\nWe are seeking $2.5 million in Series A funding to accelerate growth and market penetration. The\nfunding will be allocated as follows:\n(cid:127) Product Development (40%): $1.0M for platform enhancement and new features\n(cid:127) Sales & Marketing (30%): $750K for customer acquisition and market expansion\n(cid:127) Operations (20%): $500K for team expansion and infrastructure\n(cid:127) Working Capital (10%): $250K for operational cash flow management\nThis investment will enable us to achieve profitability by Year 3 and position EcoTech Solutions as a\nmarket leader in sustainable energy management technology.\n"
+    },
+    "key_points": [
+      "Key market drivers include:\n(cid:127) Increasing focus on energy efficiency and sustainability\n(cid:127) Government regulations promoting green building standards\n(cid:127) Rising energy costs driving demand for optimization solutions\n(cid:127) Growing adoption of IoT and smart building technologies\n(cid:127) Corporate sustainability initiatives and ESG requirements\nOur addressable market represents approximately $8.5 billion, with competitors primarily offering partial\nsolutions rather than comprehensive energy management platforms.",
+      "Key Highlights:\n(cid:127) Proven technology with 30% energy savings\n(cid:127) Target market size of $47 billion by 2027\n(cid:127) Strong founding team with 40+ years combined experience\n(cid:127) Pilot program success with 15 commercial partners\n(cid:127) Projected ROI of 350% for investors over 5 years\nMarket Analysis\nThe global smart building market is experiencing unprecedented growth, projected to reach $47 billion\nby 2027 with a CAGR of 25.1%.",
+      "Our innovative IoT-based energy management platform optimizes energy\nconsumption in commercial buildings, reducing costs by up to 30% while minimizing environmental\nimpact.",
+      "We are seeking $2.5 million in Series A funding to accelerate product development and market\nexpansion.",
+      "The\nfunding will be allocated as follows:\n(cid:127) Product Development (40%): $1.0M for platform enhancement and new features\n(cid:127) Sales & Marketing (30%): $750K for customer acquisition and market expansion\n(cid:127) Operations (20%): $500K for team expansion and infrastructure\n(cid:127) Working Capital (10%): $250K for operational cash flow management\nThis investment will enable us to achieve profitability by Year 3 and position EcoTech Solutions as a\nmarket leader in sustainable energy management technology.",
+      "--- Page 1 ---\nEcoTech Solutions: Sustainable Technology Startup\nProposal\nExecutive Summary\nEcoTech Solutions is a pioneering startup focused on developing sustainable technology solutions for\nthe renewable energy sector."
+    ],
+    "key_statistics": {
+      "numerical_values_found": 65,
+      "percentages_found": 8,
+      "sample_numbers": [
+        "1",
+        "30",
+        "2.5",
+        "127",
+        "30",
+        "127",
+        "47",
+        "2027",
+        "127",
+        "40"
+      ],
+      "sample_percentages": [
+        "30%",
+        "30%",
+        "350%",
+        "25.1%",
+        "40%"
+      ]
+    },
+    "key_themes": [
+      "market",
+      "energy",
+      "solutions",
+      "technology",
+      "management",
+      "funding",
+      "ecotech",
+      "sustainable"
+    ],
+    "readability": {
+      "error": "module 'textstat' has no attribute 'flesch_kincaid'"
+    }
+  },
+  "insights": [
+    "📄 This is a brief document with 420 words, providing a concise overview.",
+    "📊 The document is data-rich with 59 numerical values, suggesting quantitative analysis.",
+    "📈 The document contains numbers spanning a wide range, indicating diverse metrics or scales.",
+    "📉 Contains 8 percentage values, suggesting comparative or performance data.",
+    "💼 Content appears to be business/financial in nature.",
+    "📋 Document contains recommendations or conclusions, suggesting it's a report or analysis."
+  ],
+  "tables": [
+    {
+      "table_id": 1,
+      "name": "Page_1_Table_1",
+      "shape": [
+        5,
+        5
+      ],
+      "columns": [
+        "Year",
+        "Revenue",
+        "Expenses",
+        "Net Income",
+        "Customers"
+      ],
+      "data_types": {
+        "Year": 

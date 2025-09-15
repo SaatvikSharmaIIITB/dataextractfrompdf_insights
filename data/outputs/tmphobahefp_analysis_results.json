@@ -1,0 +1,335 @@
+{
+  "pdf_info": {
+    "file_path": "/var/folders/km/68cwyx4x3rg8c318442b3lkw0000gn/T/tmphobahefp.pdf",
+    "file_name": "tmphobahefp.pdf",
+    "analysis_date": "2025-09-15T20:44:35.309105",
+    "extraction_method": "pdfplumber"
+  },
+  "document_metadata": {
+    "title": "(anonymous)",
+    "author": "(anonymous)",
+    "subject": "(unspecified)",
+    "creator": "(unspecified)",
+    "pages": 1
+  },
+  "document_type": "financial (confidence: 0.57)",
+  "text_analysis": {
+    "basic_stats": {
+      "character_count": 1402,
+      "word_count": 198,
+      "sentence_count": 6,
+      "avg_words_per_sentence": 33.0,
+      "avg_chars_per_word": 7.08
+    },
+    "keywords": [
+      [
+        "revenue",
+        7
+      ],
+      [
+        "cid:127",
+        5
+      ],
+      [
+        "financial",
+        4
+      ],
+      [
+        "2024",
+        3
+      ],
+      [
+        "performance",
+        3
+      ],
+      [
+        "million",
+        3
+      ],
+      [
+        "profit",
+        3
+      ],
+      [
+        "strategic",
+        3
+      ],
+      [
+        "key",
+        3
+      ],
+      [
+        "growth",
+        3
+      ],
+      [
+        "techcorp",
+        2
+      ],
+      [
+        "summary",
+        2
+      ],
+      [
+        "strong",
+        2
+      ],
+      [
+        "net",
+        2
+      ],
+      [
+        "margins",
+        2
+      ]
+    ],
+    "key_phrases": [
+      [
+        "000",
+        0.08551336535490038
+      ],
+      [
+        "revenue",
+        0.07806415152536372
+      ],
+      [
+        "q4",
+        0.05413532517894556
+      ],
+      [
+        "financial",
+        0.04776058128106669
+      ],
+      [
+        "margins",
+        0.04693410236250336
+      ],
+      [
+        "operational",
+        0.04693410236250336
+      ],
+      [
+        "profit margins",
+        0.04693410236250336
+      ],
+      [
+        "profit",
+        0.04500699104739258
+      ],
+      [
+        "strategic",
+        0.04500699104739258
+      ],
+      [
+        "growth",
+        0.04371160643166932
+      ]
+    ],
+    "numerical_data": {
+      "percentages": [
+        "15%",
+        "18.5%",
+        "15%",
+        "22.3%",
+        "8%",
+        "12%",
+        "15.0%",
+        "18.5%",
+        "7.7%",
+        "65.1%",
+        "28.0%",
+        "39.6%",
+        "65%",
+        "12%"
+      ],
+      "currencies": [
+        "$2",
+        "$1",
+        "$2,400,000",
+        "$2,087,000",
+        "$1,680,000",
+        "$1,417,000",
+        "$1,236,000",
+        "$1,148,000",
+        "$444,000",
+        "$269,000",
+        "$535,200",
+        "$418,000",
+        "$621,000",
+        "$445,000",
+        "$2"
+      ],
+      "years": [
+        "20",
+        "20",
+        "20",
+        "20",
+        "20",
+        "20"
+      ],
+      "all_numbers": [
+        1.0,
+        2024.0,
+        2024.0,
+        15.0,
+        2.4,
+        18.5,
+        127.0,
+        15.0,
+        2023.0,
+        127.0,
+        22.3,
+        127.0,
+        8.0,
+        127.0,
+        1.2,
+        127.0,
+        12.0,
+        2024.0,
+        2023.0,
+        2.0,
+        400.0,
+        0.0,
+        2.0,
+        87.0,
+        0.0,
+        15.0,
+        1.0,
+        680.0,
+        0.0,
+        1.0,
+        417.0,
+        0.0,
+        18.5,
+        1.0,
+        236.0,
+        0.0,
+        1.0,
+        148.0,
+        0.0,
+        7.7,
+        444.0,
+        0.0,
+        269.0,
+        0.0,
+        65.1,
+        535.0,
+        200.0,
+        418.0,
+        0.0,
+        28.0,
+        621.0,
+        0.0,
+        445.0,
+        0.0,
+        39.6,
+        65.0,
+        12.0,
+        2025.0,
+        2.7
+      ],
+      "statistics": {
+        "count": 59,
+        "mean": 305.6779661016949,
+        "median": 18.5,
+        "std": 602.1407378334197,
+        "min": 0.0,
+        "max": 2025.0
+      }
+    },
+    "sentences": [
+      "TechCorp Financial Report Q4 2024 Executive Summary TechCorp demonstrated strong financial performance in Q4 2024, with revenue increasing by 15 year-over-year to 2.4 million.",
+      "Net profit margins improved to 18.5, reflecting our focus on operational efficiency and strategic cost management.",
+      "Key highlights include: (cid:127) Revenue growth of 15 compared to Q4 2023 (cid:127) EBITDA margin expansion to 22.3 (cid:127) Customer acquisition cost reduced by 8 (cid:127) Cash reserves increased to 1.2 million (cid:127) RD; investment maintained at 12 of revenue Financial Performance Summary Metric Q4 2024 Q4 2023 Change Revenue 2,400,000 2,087,000 15.0 Gross Profit 1,680,000 1,417,000 18.5 Operating Expenses 1,236,000 1,148,000 7.7 Net Income 444,000 269,000 65.1 EBITDA 535,200 418,000 28.0 Cash Flow 621,000 445,000 39.6 Key Performance Insights The significant improvement in financial metrics demonstrates the effectiveness of our strategic initiatives.",
+      "Revenue growth was driven primarily by expansion in the enterprise segment, which now represents 65 of total revenue.",
+      "The improvement in profit margins reflects successful automation of key processes and strategic vendor negotiations that reduced operational costs by 12.",
+      "Looking forward, we project continued growth in Q1 2025, with revenue expected to reach 2.7 million, supported by our expanding product portfolio and strong market demand."
+    ]
+  },
+  "executive_summary": {
+    "document_info": {
+      "word_count": 259,
+      "sentence_count": 6,
+      "estimated_reading_time_minutes": 1.3,
+      "metadata": {
+        "title": "(anonymous)",
+        "author": "(anonymous)",
+        "subject": "(unspecified)",
+        "creator": "(unspecified)",
+        "pages": 1
+      }
+    },
+    "summaries": {
+      "short": "Net profit margins improved to 18.5%, reflecting our focus on operational\nefficiency and strategic cost management. Key highlights include:\n(cid:127) Revenue growth of 15% compared to Q4 2023\n(cid:127) EBITDA margin expansion to 22.3%\n(cid:127) Customer acquisition cost reduced by 8%\n(cid:127) Cash reserves increased to $1.2 million\n(cid:127) R&D; investment maintained at 12% of revenue\nFinancial Performance Summary\nMetric Q4 2024 Q4 2023 Change\nRevenue $2,400,000 $2,087,000 +15.0%\nGross Profit $1,680,000 $1,417,000 +18.5%\nOperating Expenses $1,236,000 $1,148,000 +7.7%\nNet Income $444,000 $269,000 +65.1%\nEBITDA $535,200 $418,000 +28.0%\nCash Flow $621,000 $445,000 +39.6%\nKey Performance Insights\nThe significant improvement in financial metrics demonstrates the effectiveness of our strategic\ninitiatives. The improvement in profit margins reflects successful automation of\nkey processes and strategic vendor negotiations that reduced operational costs by 12%.",
+      "medium": "Net profit margins improved to 18.5%, reflecting our focus on operational\nefficiency and strategic cost management. Key highlights include:\n(cid:127) Revenue growth of 15% compared to Q4 2023\n(cid:127) EBITDA margin expansion to 22.3%\n(cid:127) Customer acquisition cost reduced by 8%\n(cid:127) Cash reserves increased to $1.2 million\n(cid:127) R&D; investment maintained at 12% of revenue\nFinancial Performance Summary\nMetric Q4 2024 Q4 2023 Change\nRevenue $2,400,000 $2,087,000 +15.0%\nGross Profit $1,680,000 $1,417,000 +18.5%\nOperating Expenses $1,236,000 $1,148,000 +7.7%\nNet Income $444,000 $269,000 +65.1%\nEBITDA $535,200 $418,000 +28.0%\nCash Flow $621,000 $445,000 +39.6%\nKey Performance Insights\nThe significant improvement in financial metrics demonstrates the effectiveness of our strategic\ninitiatives. Revenue growth was driven primarily by expansion in the enterprise segment, which now\nrepresents 65% of total revenue. The improvement in profit margins reflects successful automation of\nkey processes and strategic vendor negotiations that reduced operational costs by 12%. Looking forward, we project continued growth in Q1 2025, with revenue expected to reach $2.7 million,\nsupported by our expanding product portfolio and strong market demand.",
+      "long": "\n--- Page 1 ---\nTechCorp Financial Report Q4 2024\nExecutive Summary\nTechCorp demonstrated strong financial performance in Q4 2024, with revenue increasing by 15%\nyear-over-year to $2.4 million. Net profit margins improved to 18.5%, reflecting our focus on operational\nefficiency and strategic cost management. Key highlights include:\n(cid:127) Revenue growth of 15% compared to Q4 2023\n(cid:127) EBITDA margin expansion to 22.3%\n(cid:127) Customer acquisition cost reduced by 8%\n(cid:127) Cash reserves increased to $1.2 million\n(cid:127) R&D; investment maintained at 12% of revenue\nFinancial Performance Summary\nMetric Q4 2024 Q4 2023 Change\nRevenue $2,400,000 $2,087,000 +15.0%\nGross Profit $1,680,000 $1,417,000 +18.5%\nOperating Expenses $1,236,000 $1,148,000 +7.7%\nNet Income $444,000 $269,000 +65.1%\nEBITDA $535,200 $418,000 +28.0%\nCash Flow $621,000 $445,000 +39.6%\nKey Performance Insights\nThe significant improvement in financial metrics demonstrates the effectiveness of our strategic\ninitiatives. Revenue growth was driven primarily by expansion in the enterprise segment, which now\nrepresents 65% of total revenue. The improvement in profit margins reflects successful automation of\nkey processes and strategic vendor negotiations that reduced operational costs by 12%.\nLooking forward, we project continued growth in Q1 2025, with revenue expected to reach $2.7 million,\nsupported by our expanding product portfolio and strong market demand.\n"
+    },
+    "key_points": [
+      "\n--- Page 1 ---\nTechCorp Financial Report Q4 2024\nExecutive Summary\nTechCorp demonstrated strong financial performance in Q4 2024, with revenue increasing by 15%\nyear-over-year to $2.4 million.",
+      "Net profit margins improved to 18.5%, reflecting our focus on operational\nefficiency and strategic cost management.",
+      "Key highlights include:\n(cid:127) Revenue growth of 15% compared to Q4 2023\n(cid:127) EBITDA margin expansion to 22.3%\n(cid:127) Customer acquisition cost reduced by 8%\n(cid:127) Cash reserves increased to $1.2 million\n(cid:127) R&D; investment maintained at 12% of revenue\nFinancial Performance Summary\nMetric Q4 2024 Q4 2023 Change\nRevenue $2,400,000 $2,087,000 +15.0%\nGross Profit $1,680,000 $1,417,000 +18.5%\nOperating Expenses $1,236,000 $1,148,000 +7.7%\nNet Income $444,000 $269,000 +65.1%\nEBITDA $535,200 $418,000 +28.0%\nCash Flow $621,000 $445,000 +39.6%\nKey Performance Insights\nThe significant improvement in financial metrics demonstrates the effectiveness of our strategic\ninitiatives.",
+      "Revenue growth was driven primarily by expansion in the enterprise segment, which now\nrepresents 65% of total revenue.",
+      "The improvement in profit margins reflects successful automation of\nkey processes and strategic vendor negotiations that reduced operational costs by 12%.",
+      "Looking forward, we project continued growth in Q1 2025, with revenue expected to reach $2.7 million,\nsupported by our expanding product portfolio and strong market demand."
+    ],
+    "key_statistics": {
+      "numerical_values_found": 59,
+      "percentages_found": 14,
+      "sample_numbers": [
+        "1",
+        "2024",
+        "2024",
+        "15",
+        "2.4",
+        "18.5",
+        "127",
+        "15",
+        "2023",
+        "127"
+      ],
+      "sample_percentages": [
+        "15%",
+        "18.5%",
+        "15%",
+        "22.3%",
+        "8%"
+      ]
+    },
+    "key_themes": [
+      "revenue",
+      "financial",
+      "performance",
+      "million",
+      "profit",
+      "strategic",
+      "growth",
+      "techcorp"
+    ],
+    "readability": {
+      "error": "module 'textstat' has no attribute 'flesch_kincaid'"
+    }
+  },
+  "insights": [
+    "📄 This is a brief document with 259 words, providing a concise overview.",
+    "📊 The document is data-rich with 59 numerical values, suggesting quantitative analysis.",
+    "📈 The document contains numbers spanning a wide range, indicating diverse metrics or scales.",
+    "📉 Contains 14 percentage values, suggesting comparative or performance data.",
+    "💼 Content appears to be business/financial in nature.",
+    "📋 Document contains recommendations or conclusions, suggesting it's a report or analysis."
+  ],
+  "tables": [
+    {
+      "table_id": 1,
+      "name": "Page_1_Table_1",
+      "shape": [
+        6,
+        4
+      ],
+      "columns": [
+        "Metric",
+        "Q4 2024",
+        "Q4 2023",
+        "Change"
+      ],
+      "data_types": {
+        "Metric": 

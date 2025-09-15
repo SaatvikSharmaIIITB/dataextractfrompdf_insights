@@ -1,0 +1,300 @@
+{
+  "pdf_info": {
+    "file_path": "/var/folders/km/68cwyx4x3rg8c318442b3lkw0000gn/T/tmprr5c6bfu.pdf",
+    "file_name": "tmprr5c6bfu.pdf",
+    "analysis_date": "2025-09-15T20:36:15.925008",
+    "extraction_method": "pdfplumber"
+  },
+  "document_metadata": {
+    "title": "(anonymous)",
+    "author": "(anonymous)",
+    "subject": "(unspecified)",
+    "creator": "(unspecified)",
+    "pages": 2
+  },
+  "document_type": "research (confidence: 0.57)",
+  "text_analysis": {
+    "basic_stats": {
+      "character_count": 3032,
+      "word_count": 387,
+      "sentence_count": 16,
+      "avg_words_per_sentence": 24.19,
+      "avg_chars_per_word": 7.83
+    },
+    "keywords": [
+      [
+        "language",
+        6
+      ],
+      [
+        "models",
+        6
+      ],
+      [
+        "performance",
+        6
+      ],
+      [
+        "reasoning",
+        6
+      ],
+      [
+        "comprehensive",
+        5
+      ],
+      [
+        "analysis",
+        5
+      ],
+      [
+        "gpt-4",
+        5
+      ],
+      [
+        "across",
+        5
+      ],
+      [
+        "improvements",
+        5
+      ],
+      [
+        "cid:127",
+        5
+      ],
+      [
+        "capabilities",
+        4
+      ],
+      [
+        "model",
+        4
+      ],
+      [
+        "evaluation",
+        4
+      ],
+      [
+        "large",
+        3
+      ],
+      [
+        "generation",
+        3
+      ]
+    ],
+    "key_phrases": [
+      [
+        "language",
+        0.041185775249607405
+      ],
+      [
+        "models",
+        0.037406181739533896
+      ],
+      [
+        "reasoning",
+        0.03678488710929369
+      ],
+      [
+        "gpt",
+        0.034844214341425685
+      ],
+      [
+        "performance",
+        0.03209596132584917
+      ],
+      [
+        "improvements",
+        0.029796941675546064
+      ],
+      [
+        "language models",
+        0.02841202196868605
+      ],
+      [
+        "comprehensive",
+        0.027226470172656825
+      ],
+      [
+        "analysis",
+        0.026702005756249203
+      ],
+      [
+        "capabilities",
+        0.026669496933563398
+      ]
+    ],
+    "numerical_data": {
+      "percentages": [
+        "87%",
+        "73%",
+        "23%",
+        "34%",
+        "41%",
+        "87%",
+        "73%",
+        "12%",
+        "8%"
+      ],
+      "currencies": [],
+      "years": [
+        "20"
+      ],
+      "all_numbers": [
+        1.0,
+        4.0,
+        4.0,
+        4.0,
+        87.0,
+        73.0,
+        1.0,
+        4.0,
+        2023.0,
+        2.0,
+        127.0,
+        15.0,
+        127.0,
+        1.0,
+        0.0,
+        127.0,
+        127.0,
+        127.0,
+        3.0,
+        4.0,
+        23.0,
+        3.5,
+        34.0,
+        41.0,
+        87.0,
+        73.0,
+        2.0,
+        12.0,
+        8.0
+      ],
+      "statistics": {
+        "count": 29,
+        "mean": 108.43103448275862,
+        "median": 12.0,
+        "std": 364.92417077547935,
+        "min": 0.0,
+        "max": 2023.0
+      }
+    },
+    "sentences": [
+      "Advances in Large Language Models: A Comprehensive Analysis of GPT-4 and Beyond Abstract This paper presents a comprehensive analysis of recent advances in Large Language Models (LLMs  with particular focus on GPT-4 and emerging architectures.",
+      "We examine the evolution of transformer-based models, their capabilities in natural language understanding and generation, and their applications across various domains.",
+      "Our research includes performance benchmarks, architectural innovations, and ethical considerations surrounding LLM deployment.",
+      "Key findings indicate significant improvements in reasoning capabilities, with GPT-4 achieving 87 accuracy on complex reasoning tasks compared to 73 for its predecessor.",
+      "However, challenges remain in areas of factual accuracy, bias mitigation, and computational efficiency.",
+      "Introduction Large Language Models have emerged as one of the most significant breakthroughs in artificial intelligence research over the past decade.",
+      "The progression from early neural language models to sophisticated transformer architectures has revolutionized natural language processing capabilities.",
+      "GPT-4, released in 2023, represents a substantial leap forward in model performance, demonstrating remarkable abilities in text generation, code synthesis, and complex reasoning tasks.",
+      "The impact of these models extends beyond academic research, influencing industries ranging from software development to content creation, education, and healthcare.",
+      "This comprehensive analysis aims to provide insights into the current state of LLM technology and its future trajectory.",
+      "Methodology Our analysis employed a multi-faceted approach to evaluate LLM performance: (cid:127) Benchmark Testing: Comprehensive evaluation across 15 standardized NLP benchmarks (cid:127) Human Evaluation: Expert assessment of model outputs across 1,000 diverse prompts (cid:127) Computational Analysis: Performance profiling and efficiency measurements (cid:127) Bias Assessment: Systematic evaluation of potential biases in model responses (cid:127) Real-world Applications: Case studies across multiple industry verticals 3.",
+      "Results and Findings Our comprehensive evaluation revealed several key insights: Performance Improvements: GPT-4 demonstrated substantial improvements across all tested benchmarks, with an average performance increase of 23 compared to GPT-3.5.",
+      "Particularly notable improvements were observed in mathematical reasoning (34 improvement) and code generation tasks (41 improvement  Reasoning Capabilities: The model showed enhanced ability to perform multi-step reasoning, with success rates of 87 on complex logical problems compared to 73 for previous versions.",
+      "This improvement is attributed to better training methodologies and architectural refinements.",
+      "Limitations: Despite improvements, challenges persist in factual accuracy for specialized domains, with error rates of 12 for technical content and 8 for current events.",
+      "Bias mitigation remains an ongoing concern, particularly in sensitive topics."
+    ]
+  },
+  "executive_summary": {
+    "document_info": {
+      "word_count": 476,
+      "sentence_count": 19,
+      "estimated_reading_time_minutes": 2.4,
+      "metadata": {
+        "title": "(anonymous)",
+        "author": "(anonymous)",
+        "subject": "(unspecified)",
+        "creator": "(unspecified)",
+        "pages": 2
+      }
+    },
+    "summaries": {
+      "short": "Key findings\nindicate significant improvements in reasoning capabilities, with GPT-4 achieving 87% accuracy on\ncomplex reasoning tasks compared to 73% for its predecessor. GPT-4, released in 2023, represents a substantial leap forward in model performance, demonstrating\nremarkable abilities in text generation, code synthesis, and complex reasoning tasks. Bias mitigation remains an\nongoing concern, particularly in sensitive topics.",
+      "medium": "Key findings\nindicate significant improvements in reasoning capabilities, with GPT-4 achieving 87% accuracy on\ncomplex reasoning tasks compared to 73% for its predecessor. GPT-4, released in 2023, represents a substantial leap forward in model performance, demonstrating\nremarkable abilities in text generation, code synthesis, and complex reasoning tasks. Results and Findings\nOur comprehensive evaluation revealed several key insights:\nPerformance Improvements: GPT-4 demonstrated substantial improvements across all tested\nbenchmarks, with an average performance increase of 23% compared to GPT-3.5. --- Page 2 ---\nLimitations: Despite improvements, challenges persist in factual accuracy for specialized domains,\nwith error rates of 12% for technical content and 8% for current events. Bias mitigation remains an\nongoing concern, particularly in sensitive topics.",
+      "long": "We examine the evolution of\ntransformer-based models, their capabilities in natural language understanding and generation, and\ntheir applications across various domains. Key findings\nindicate significant improvements in reasoning capabilities, with GPT-4 achieving 87% accuracy on\ncomplex reasoning tasks compared to 73% for its predecessor. Introduction\nLarge Language Models have emerged as one of the most significant breakthroughs in artificial\nintelligence research over the past decade. GPT-4, released in 2023, represents a substantial leap forward in model performance, demonstrating\nremarkable abilities in text generation, code synthesis, and complex reasoning tasks. Results and Findings\nOur comprehensive evaluation revealed several key insights:\nPerformance Improvements: GPT-4 demonstrated substantial improvements across all tested\nbenchmarks, with an average performance increase of 23% compared to GPT-3.5. Particularly notable\nimprovements were observed in mathematical reasoning (34% improvement) and code generation\ntasks (41% improvement). --- Page 2 ---\nLimitations: Despite improvements, challenges persist in factual accuracy for specialized domains,\nwith error rates of 12% for technical content and 8% for current events. Bias mitigation remains an\nongoing concern, particularly in sensitive topics."
+    },
+    "key_points": [
+      "Key findings\nindicate significant improvements in reasoning capabilities, with GPT-4 achieving 87% accuracy on\ncomplex reasoning tasks compared to 73% for its predecessor.",
+      "Bias mitigation remains an\nongoing concern, particularly in sensitive topics.",
+      "GPT-4, released in 2023, represents a substantial leap forward in model performance, demonstrating\nremarkable abilities in text generation, code synthesis, and complex reasoning tasks.",
+      "Results and Findings\nOur comprehensive evaluation revealed several key insights:\nPerformance Improvements: GPT-4 demonstrated substantial improvements across all tested\nbenchmarks, with an average performance increase of 23% compared to GPT-3.5.",
+      "--- Page 2 ---\nLimitations: Despite improvements, challenges persist in factual accuracy for specialized domains,\nwith error rates of 12% for technical content and 8% for current events.",
+      "Introduction\nLarge Language Models have emerged as one of the most significant breakthroughs in artificial\nintelligence research over the past decade."
+    ],
+    "key_statistics": {
+      "numerical_values_found": 29,
+      "percentages_found": 9,
+      "sample_numbers": [
+        "1",
+        "4",
+        "4",
+        "4",
+        "87",
+        "73",
+        "1",
+        "4",
+        "2023",
+        "2"
+      ],
+      "sample_percentages": [
+        "87%",
+        "73%",
+        "23%",
+        "34%",
+        "41%"
+      ]
+    },
+    "key_themes": [
+      "language",
+      "models",
+      "performance",
+      "reasoning",
+      "comprehensive",
+      "analysis",
+      "across",
+      "improvements"
+    ],
+    "readability": {
+      "error": "module 'textstat' has no attribute 'flesch_kincaid'"
+    }
+  },
+  "insights": [
+    "📄 This is a brief document with 476 words, providing a concise overview.",
+    "📊 The document is data-rich with 29 numerical values, suggesting quantitative analysis.",
+    "📈 The document contains numbers spanning a wide range, indicating diverse metrics or scales.",
+    "📉 Contains 9 percentage values, suggesting comparative or performance data.",
+    "🔬 Content appears to be research or academic in nature."
+  ],
+  "tables": [],
+  "visualizations": [
+    "data/outputs/tmprr5c6bfu_wordcloud.png",
+    "data/outputs/tmprr5c6bfu_keywords.png",
+    "data/outputs/tmprr5c6bfu_distribution.png",
+    "data/outputs/tmprr5c6bfu_dashboard.html",
+    "data/outputs/tmprr5c6bfu_report.png"
+  ],
+  "llm_enhanced": {
+    "available": true,
+    "executive_summary": "\nThis document contains 387 words and focuses primarily on language, models, performance. \n\nThe analysis reveals a research (confidence: 0.57) document with \n29 numerical data points. \n\nKey themes include language, models, performance, reasoning, comprehensive, \nindicating this document may be valuable for stakeholders interested in these areas.\n\nNote: Enhanced AI-generated summary requires Google API key configuration.\n",
+    "insights_report": "\n📄 Document Analysis: Standard text processing completed successfully.\n📊 Data Content: Numerical values and key themes have been extracted.\n🔍 Content Focus: Keywords indicate the main topics and areas of emphasis.\n📈 Analytical Value: Document provides structured information for further analysis.\n💡 Usage Recommendation: Consider reviewing extracted data and visualizations for insights.\n\nNote: Enhanced AI-generated insights require Google API key configuration.\n",
+    "recommendations": [
+      "Review the keyword analysis to understand main document themes",
+      "Examine numerical data extractions for quantitative insights",
+      "Use generated visualizations to identify patterns and trends",
+      "Consider the document classification for appropriate use cases",
+      "Share relevant sections with stakeholders based on keyword relevance",
+      "Configure Google API key for enhanced AI-powered recommendations"
+    ],
+    "classification": {
+      "category": "Research Document",
+      "confidence": 0.6,
+      "reasoning": "Basic keyword-based classification",
+      "subcategory": "Standard Analysis"
+    }
+  }
+}

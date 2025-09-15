@@ -1,0 +1,1 @@
+# Core Frameworkstreamlit>=1.49.0# PDF ProcessingPyPDF2>=3.0.0pdfplumber>=0.10.0# Data Analysispandas>=2.0.0numpy>=1.24.0# Natural Language Processingnltk>=3.8.0scikit-learn>=1.3.0textstat>=0.7.0# Visualizationsmatplotlib>=3.7.0seaborn>=0.12.0plotly>=5.15.0wordcloud>=1.9.0# AI/LLM Integrationgoogle-generativeai>=0.3.0# Utilitiespython-dotenv>=1.0.0Pillow>=10.0.0reportlab>=4.0.0
